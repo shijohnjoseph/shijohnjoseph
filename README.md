@@ -1,5 +1,16 @@
 ## Hi there 👋
 
+My name is Shijohn Joseph, I am a backend and AI engineer focused on architecting & developing intelligent applications 🤖. 
+
+I specialize in building enterprise-grade backend systems and integrating Large Language Models (LLMs) with secure cloud environments.
+
+🧠 Current focus: Designing Retrieval-Augmented Generation (RAG) patterns for semantic search.
+
+🚀 Core expertise: Developing high-performance microservices using .NET/C# and Python.
+
+☁️ Cloud strategy: Deploying serverless and containerized workloads securely on AWS.
+
+💼 Let's collaborate on AI/Cloud projects!
 <!--
 **shijohnjoseph/shijohnjoseph** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
